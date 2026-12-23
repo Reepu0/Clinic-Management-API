@@ -1,4 +1,5 @@
 ﻿using ClinicManagement.DTOs.Clinics;
+using ClinicManagement.Exceptions;
 using ClinicManagement.Services.Interfaces;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
@@ -37,11 +38,13 @@ namespace ClinicManagement.Controllers
         [HttpPost]
         [ProducesResponseType(StatusCodes.Status201Created)]
         [ProducesResponseType(StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(StatusCodes.Status404NotFound)]
+        [ProducesResponseType(StatusCodes.Status409Conflict)]
+        [ProducesResponseType(StatusCodes.Status500InternalServerError)]
         public async Task<ActionResult<ClinicDto>> Create(CreateClinicDto dto,  CancellationToken ct)
         {
             var clinic = await _clinicService.CreateAsync(dto, ct);
-
-            return CreatedAtAction(nameof(GetById), new {id = clinic.Id}, clinic);
+            return CreatedAtAction(nameof(GetById), new { id = clinic.Id }, clinic);
         }
 
 
@@ -49,6 +52,8 @@ namespace ClinicManagement.Controllers
         [ProducesResponseType(StatusCodes.Status204NoContent)]
         [ProducesResponseType(StatusCodes.Status400BadRequest)]
         [ProducesResponseType(StatusCodes.Status404NotFound)]
+        [ProducesResponseType(StatusCodes.Status409Conflict)]
+        [ProducesResponseType(StatusCodes.Status500InternalServerError)]
         public async Task<IActionResult> Update(int id, UpdateClinicDto dto, CancellationToken ct) 
         {
             return await _clinicService.UpdateAsync(id, dto, ct) ? NoContent() : NotFound();

@@ -8,7 +8,7 @@ namespace ClinicManagement.Contexts
     {
         public ClinicDbContext(DbContextOptions<ClinicDbContext> options) : base(options)
         {
-            
+
         }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
@@ -18,6 +18,7 @@ namespace ClinicManagement.Contexts
 
 
 
-        public DbSet<Clinic> Clinics { get; set; } 
+        public DbSet<Clinic> Clinics { get; set; }
+        public DbSet<Patient> Patients { get; set; }
     }
 }

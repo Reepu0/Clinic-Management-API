@@ -1,0 +1,44 @@
+[
+  {
+    "fullName": "Ahmed Mahmoud",
+    "phone": "01023456781",
+    "email": "ahmed.mahmoud@mail.com",
+    "dateOfBirth": "1988-02-10",
+    "gender": "Male"
+  },
+  {
+    "fullName": "Fatma Ali",
+    "phone": "01023456153",
+    "email": "fatma.ali@mail.com",
+    "dateOfBirth": "1988-02-10",
+    "gender": "Female"
+  },
+  {
+    "fullName": "Mahmoud Saead",
+    "phone": "01023456241",
+    "email": "mahmoud.saead@mail.com",
+    "dateOfBirth": "1983-02-10",
+    "gender": "Male"
+  },
+  {
+    "fullName": "Mostafa Ali",
+    "phone": "010256356781",
+    "email": "mostafa.ali@mail.com",
+    "dateOfBirth": "1988-02-10",
+    "gender": "Male"
+  },
+  {
+    "fullName": "Heba Kamel",
+    "phone": "01020002342",
+    "email": "heba.kamel@mail.com",
+    "dateOfBirth": "1988-02-10",
+    "gender": "Female"
+  },
+  {
+    "fullName": "Osama Mahmoud",
+    "phone": "015020356781",
+    "email": "osama.mahmoud@mail.com",
+    "dateOfBirth": "1988-02-10",
+    "gender": "Male"
+  }
+]
