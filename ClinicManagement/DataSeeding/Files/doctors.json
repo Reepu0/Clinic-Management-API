@@ -1,0 +1,26 @@
+[
+  {
+    "fullName": "DoctorNumber1",
+    "Email": "doctor.number1@gmail.com",
+    "Phone": "01234567890",
+    "Title": "Consultant",
+    "YearsOfExperience": 3,
+    "ClinicId": 1
+  },
+  {
+    "fullName": "DoctorNumber3",
+    "Email": "doctor.numbe23@gmail.com",
+    "Phone": "01234567895",
+    "Title": "Specialist",
+    "YearsOfExperience": 3,
+    "ClinicId": 1
+  },
+  {
+    "fullName": "DoctorNumber3",
+    "Email": "doctor.number3@gmail.com",
+    "Phone": "01234567899",
+    "Title": "Resident",
+    "YearsOfExperience": 5,
+    "ClinicId": 2
+  }
+]
